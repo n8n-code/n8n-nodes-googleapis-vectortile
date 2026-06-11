@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevGoogleapisVectortile",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-googleapis-vectortile"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-googleapis-vectortile?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}

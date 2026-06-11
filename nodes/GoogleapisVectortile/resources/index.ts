@@ -1,0 +1,1 @@
+export { terraintilesDescription } from './terraintiles';
